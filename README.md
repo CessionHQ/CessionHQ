@@ -1,3 +1,5 @@
+![Cession emblem on brushed black metal](./cession-header.png)
+
 # Cession
 
 **A marketplace for acquiring Solana projects** · In development
